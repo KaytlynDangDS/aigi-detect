@@ -1,0 +1,13 @@
+# conda env create -f environment.yml && conda activate aigi
+# Sau đó cài torch có CUDA theo pytorch.org nếu bản pip dưới đây không nhận GPU.
+name: aigi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch
+      - torchvision
+      - -r requirements.txt
