@@ -1,0 +1,6 @@
+Run: VIT3_all_vrex_final_full_s0 | ngưỡng 0.4184 (điểm AI >= ngưỡng -> đoán AI)
+Tổng 19200 dự đoán, sai 2064. Ảnh đã copy: 2224 (không tìm thấy: 0).
+Files: du_doan_tat_ca.csv (mọi ảnh), loi.csv (ảnh sai, sai nặng nhất lên đầu), tong_ket_loi.csv (tỉ lệ sai theo nguồn).
+Ảnh: anh/<test_goc|test_sach>/<THAT_bi_doan_AI|AI_bi_doan_THAT|doi_chung_dung>/<nguồn>/<điểm>_<tên file>
+Lưu ý: mỗi bộ sinh có 600 ảnh THẬT riêng (ImageNet, không trùng nhau giữa các bộ sinh). test_goc = ảnh gốc; test_sach = cùng bộ ảnh đã khử thiên lệch định dạng/kích thước.
+Kết quả tổng của 11 run: KET_QUA_TOAN_ANH.md / .csv

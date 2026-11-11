@@ -1,0 +1,25 @@
+DEMO 4 ĐẶC TRƯNG CỤC BỘ (RGB, WPT, HH, NPR) — đóng gói 11/11/2026
+=================================================================
+Chạy demo: bấm đúp chay_demo_4_dac_trung.bat
+  - Lần đầu tự tạo .venv và cài thư viện (cần Internet, cần Python 3.10-3.12). Không cần tải CLIP.
+  - Không cần GPU (CPU chạy được, chậm hơn). Không cần dữ liệu GenImage.
+  - Mặc định chạy trên 8 ảnh mẫu trong demo_anh/. Muốn thử ảnh khác: kéo thả ảnh / thư mục ảnh vào file .bat.
+  - Kết quả: demo_4_dac_trung.html (tự mở) + demo_4_dac_trung_ket_qua.csv.
+    Trong gói đã có sẵn 2 file này, là kết quả chạy thử trên 8 ảnh mẫu.
+
+Mô hình trong runs/ (mỗi thư mục có final.pt, config.json, result.json, train.log, eval_tiles_clean.json, preds_*.npz):
+  VIT3_local4_erm_full_s0   GỘP 4 đặc trưng RGB + WPT + HH + NPR (19 nhóm), ERM   <- mô hình chính của demo
+  VIT1_rgb_deb_full_s0      chỉ RGB
+  VIT2_wpt_deb_full_s0      chỉ WPT (wavelet 16 dải)
+  VIT2_hh_deb_full_s0       chỉ HH
+  VIT2_npr_deb_full_s0      chỉ NPR
+Cả 5 mô hình: ViT-S, toàn ảnh (cửa sổ 256x256 trượt bước 128, gộp bằng attention), train trên SD1.4 đã debias, 3 epoch.
+
+Kết quả test: KET_QUA_4_DAC_TRUNG.csv (tổng hợp từ eval_tiles_clean.json của 5 run)
+  - test gốc  = genimage_all_val_s600, test sạch = genimage_all_val_debiased_s600 (600 ảnh thật + 600 ảnh AI mỗi bộ sinh, 8 bộ sinh)
+  - seen = sd14, sd15, mj, wukong ; unseen = adm, glide, vqdm, biggan
+  - acc_nguongVAL = độ chính xác tại ngưỡng chọn trên VAL lúc train
+
+Code: src/ (đặc trưng: features.py, mô hình: models.py, train: train.py, đánh giá: evaluate.py, demo: demo.py)
+  - src/demo.py trong gói này có thêm 1 tên hiển thị cho mô hình gộp 4 đặc trưng; còn lại giống bản aigi_final.
+Train lại mô hình gộp 4 đặc trưng: xem HUONG_DAN.txt (train_4_dac_trung.py, chay_train_4_dac_trung.bat).

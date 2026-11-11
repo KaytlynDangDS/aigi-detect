@@ -1,0 +1,41 @@
+image,width,height,run,model,n_tiles,score,threshold,verdict,mil
+demo_anh\AI_adm_584_adm_153.png,256,256,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,1,0.000193,0.742856,real,True
+demo_anh\AI_adm_584_adm_153.png,256,256,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,1,0.01185,0.886966,real,True
+demo_anh\AI_adm_584_adm_153.png,256,256,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,1,7e-06,0.54131,real,True
+demo_anh\AI_adm_584_adm_153.png,256,256,VIT2_hh_deb_full_s0,HH · toàn ảnh,1,0.7637,0.687395,ai,True
+demo_anh\AI_adm_584_adm_153.png,256,256,VIT2_npr_deb_full_s0,NPR · toàn ảnh,1,0.001843,0.723573,real,True
+demo_anh\AI_biggan_195_biggan_00074.png,128,128,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,1,0.036903,0.742856,real,True
+demo_anh\AI_biggan_195_biggan_00074.png,128,128,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,1,0.688981,0.886966,real,True
+demo_anh\AI_biggan_195_biggan_00074.png,128,128,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,1,0.434461,0.54131,real,True
+demo_anh\AI_biggan_195_biggan_00074.png,128,128,VIT2_hh_deb_full_s0,HH · toàn ảnh,1,0.819145,0.687395,ai,True
+demo_anh\AI_biggan_195_biggan_00074.png,128,128,VIT2_npr_deb_full_s0,NPR · toàn ảnh,1,0.322269,0.723573,real,True
+demo_anh\AI_mj_768_midjourney_197.png,1024,1024,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,49,0.647244,0.742856,real,True
+demo_anh\AI_mj_768_midjourney_197.png,1024,1024,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,49,0.294406,0.886966,real,True
+demo_anh\AI_mj_768_midjourney_197.png,1024,1024,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,49,0.170733,0.54131,real,True
+demo_anh\AI_mj_768_midjourney_197.png,1024,1024,VIT2_hh_deb_full_s0,HH · toàn ảnh,49,0.719297,0.687395,ai,True
+demo_anh\AI_mj_768_midjourney_197.png,1024,1024,VIT2_npr_deb_full_s0,NPR · toàn ảnh,49,0.877687,0.723573,ai,True
+demo_anh\AI_sd14_025_sdv4_00020.png,512,512,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,9,0.967591,0.742856,ai,True
+demo_anh\AI_sd14_025_sdv4_00020.png,512,512,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,9,0.996876,0.886966,ai,True
+demo_anh\AI_sd14_025_sdv4_00020.png,512,512,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,9,0.989656,0.54131,ai,True
+demo_anh\AI_sd14_025_sdv4_00020.png,512,512,VIT2_hh_deb_full_s0,HH · toàn ảnh,9,0.012949,0.687395,real,True
+demo_anh\AI_sd14_025_sdv4_00020.png,512,512,VIT2_npr_deb_full_s0,NPR · toàn ảnh,9,0.903021,0.723573,ai,True
+demo_anh\THAT_adm_ILSVRC2012_val_00014053.jpg,500,375,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,6,0.001779,0.742856,real,True
+demo_anh\THAT_adm_ILSVRC2012_val_00014053.jpg,500,375,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,6,0.009197,0.886966,real,True
+demo_anh\THAT_adm_ILSVRC2012_val_00014053.jpg,500,375,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,6,0.000338,0.54131,real,True
+demo_anh\THAT_adm_ILSVRC2012_val_00014053.jpg,500,375,VIT2_hh_deb_full_s0,HH · toàn ảnh,6,0.016023,0.687395,real,True
+demo_anh\THAT_adm_ILSVRC2012_val_00014053.jpg,500,375,VIT2_npr_deb_full_s0,NPR · toàn ảnh,6,0.004266,0.723573,real,True
+demo_anh\THAT_biggan_ILSVRC2012_val_00003467.jpg,500,430,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,9,0.000265,0.742856,real,True
+demo_anh\THAT_biggan_ILSVRC2012_val_00003467.jpg,500,430,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,9,0.000132,0.886966,real,True
+demo_anh\THAT_biggan_ILSVRC2012_val_00003467.jpg,500,430,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,9,4.4e-05,0.54131,real,True
+demo_anh\THAT_biggan_ILSVRC2012_val_00003467.jpg,500,430,VIT2_hh_deb_full_s0,HH · toàn ảnh,9,0.781638,0.687395,ai,True
+demo_anh\THAT_biggan_ILSVRC2012_val_00003467.jpg,500,430,VIT2_npr_deb_full_s0,NPR · toàn ảnh,9,0.4244,0.723573,real,True
+demo_anh\THAT_mj_ILSVRC2012_val_00009577.jpg,500,347,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,6,0.010776,0.742856,real,True
+demo_anh\THAT_mj_ILSVRC2012_val_00009577.jpg,500,347,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,6,0.037148,0.886966,real,True
+demo_anh\THAT_mj_ILSVRC2012_val_00009577.jpg,500,347,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,6,0.000771,0.54131,real,True
+demo_anh\THAT_mj_ILSVRC2012_val_00009577.jpg,500,347,VIT2_hh_deb_full_s0,HH · toàn ảnh,6,0.636312,0.687395,real,True
+demo_anh\THAT_mj_ILSVRC2012_val_00009577.jpg,500,347,VIT2_npr_deb_full_s0,NPR · toàn ảnh,6,0.134325,0.723573,real,True
+demo_anh\THAT_sd14_ILSVRC2012_val_00043383.jpg,800,548,VIT3_local4_erm_full_s0,Gộp 4 đặc trưng (RGB + WPT + HH + NPR) · toàn ảnh,24,0.835588,0.742856,ai,True
+demo_anh\THAT_sd14_ILSVRC2012_val_00043383.jpg,800,548,VIT1_rgb_deb_full_s0,RGB · toàn ảnh,24,0.728283,0.886966,real,True
+demo_anh\THAT_sd14_ILSVRC2012_val_00043383.jpg,800,548,VIT2_wpt_deb_full_s0,WPT · toàn ảnh,24,0.239428,0.54131,real,True
+demo_anh\THAT_sd14_ILSVRC2012_val_00043383.jpg,800,548,VIT2_hh_deb_full_s0,HH · toàn ảnh,24,0.775069,0.687395,ai,True
+demo_anh\THAT_sd14_ILSVRC2012_val_00043383.jpg,800,548,VIT2_npr_deb_full_s0,NPR · toàn ảnh,24,0.9688,0.723573,ai,True

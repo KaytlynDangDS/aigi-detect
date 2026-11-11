@@ -1,0 +1,27 @@
+TRAIN LẠI MÔ HÌNH GỘP 4 ĐẶC TRƯNG (RGB, WPT, HH, NPR) — BỎ FFT VÀ CLIP — TRÊN MÁY MỚI
+=====================================================================================
+Chỉ train MỘT mô hình: VIT3_local4_erm_full_s0. Không train lại các mô hình khác.
+Dùng lại đúng dữ liệu cũ (cùng ảnh, cùng chia train/VAL/test) và đúng cấu hình của Fusion · ERM.
+
+1. Code: giải nén aigi_final.zip (trên Google Drive) ra máy mới — đây là bản code đã train các mô hình *_full.
+   Chép 5 file trong thư mục này vào CÙNG chỗ với src/ và config.yaml:
+     train_4_dac_trung.py, chay_train_4_dac_trung.bat (Windows) / chay_train_4_dac_trung.sh (Linux),
+     doi_duong_dan_du_lieu.py, cau_hinh_goc_VIT3_all_erm_full_s0.json
+   Cài môi trường như lần trước (requirements của aigi_final), cần GPU + PyTorch có CUDA.
+
+2. Dữ liệu: từ máy cũ chép sang máy mới
+     - thư mục lists/ (các file .csv danh sách ảnh)  -> đặt cạnh src/
+     - NGUYÊN thư mục dữ liệu cũ (ví dụ D:/aigi-data): raw/genimage, debiased/, các ảnh môi trường mô phỏng (sim),
+       cache/ nếu có. Giữ nguyên cấu trúc bên trong; đặt ở đâu trên máy mới cũng được.
+
+3. Đổi đường dẫn sang máy mới (xem trước rồi chạy thật):
+     python doi_duong_dan_du_lieu.py --cu D:/aigi-data --moi <thư mục dữ liệu trên máy mới> --dry-run
+     python doi_duong_dan_du_lieu.py --cu D:/aigi-data --moi <thư mục dữ liệu trên máy mới>
+   Cuối cùng phải báo "thiếu 0". Nếu thiếu: kiểm tra lại --moi hoặc chép thêm dữ liệu.
+
+4. Train + đánh giá (khoảng 2-3 giờ trên GTX 1650):
+     chay_train_4_dac_trung.bat --dry-run       (phải thấy Đặc trưng: ['rgb', 'wpt', 'hh', 'npr'] và feature_mode: full)
+     chay_train_4_dac_trung.bat --base-config cau_hinh_goc_VIT3_all_erm_full_s0.json
+   Linux: ./chay_train_4_dac_trung.sh ... (cùng tham số)
+
+5. Gửi lại thư mục <runs>/VIT3_local4_erm_full_s0/: final.pt, config.json, result.json, eval_tiles_clean.json.
