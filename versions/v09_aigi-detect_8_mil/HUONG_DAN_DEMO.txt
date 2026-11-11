@@ -1,0 +1,43 @@
+﻿DEMO PHÁT HIỆN ẢNH DO AI TẠO (ViT + đặc trưng + phạt V-REx)
+==========================================================
+
+1. Giải nén, bấm đúp chay_demo.bat
+   - Lần đầu: tự tạo .venv, cài thư viện, tải CLIP ViT-L/14 (~900 MB) -> cần Internet.
+   - Chạy trên ảnh mẫu trong demo_anh/ và mở demo.html.
+2. Muốn thử ảnh của bạn: kéo thả file ảnh (hoặc thư mục ảnh) vào chay_demo.bat.
+   Hoặc trong terminal:  python -m src.demo --run VIT3_all_vrex_final_s0 --images anh.jpg thu_muc/ --html demo.html
+
+Mô hình: runs/VIT3_all_vrex_final_s0/final.pt
+  - Thân ViT-S, 28 nhóm đặc trưng (RGB, wavelet, HH, NPR, Fourier, CLIP), train trên SD1.4 (dữ liệu đã khử thiên lệch)
+    + 3 môi trường mô phỏng (upsample, VAE SD, VAE SDXL), phạt V-REx.
+  - Ngưỡng quyết định 0,44 (chọn trên tập VAL lúc train).
+  - Test sạch (600 ảnh mỗi generator): AUROC unseen 97,7 | Acc unseen 88,0 (xem paper/vit/).
+
+Lưu ý khi trình bày:
+  - Mô hình học trên ảnh JPEG; ảnh AI dạng PNG gốc (chưa nén) cho kết quả kém hơn (AUROC unseen test gốc 92,3).
+  - Thư mục demo_anh hiện có 8 ảnh, mô hình đoán đúng 5/8 (sai: ảnh AI SD1.4 và ADM, một ảnh thật) -> nên chọn lại ảnh mẫu trước khi trình chiếu.
+
+CHẤM ĐIỂM TOÀN ẢNH (cập nhật)
+  - Mặc định demo chấm điểm TOÀN ẢNH: chia ảnh thành các mảnh 256x256 phủ kín (không thu nhỏ), gộp điểm các mảnh
+    (trung bình logit). Muốn cách cũ (1 vùng giữa): thêm --mode center.
+  - Ảnh rất lớn (ảnh điện thoại 12MP ~ 192 mảnh) chạy chậm trên CPU: thêm --max-tiles 36 để giới hạn số mảnh.
+  - Chọn lại ngưỡng cho chế độ toàn ảnh (cần dữ liệu VAL, KHÔNG cần train lại):
+      python -m src.evaluate retune-thr --runs VIT3_all_vrex_final_s0 --mode tiles
+  - Đo lại kết quả trên tập test ở chế độ toàn ảnh (ghi ra eval_tiles_clean.json, không đè kết quả cũ):
+      python -m src.evaluate run --runs VIT3_all_vrex_final_s0 --lists genimage_all_val_s600 genimage_all_val_debiased_s600 --mode tiles
+  - Train mới: config.yaml train.full_image_crop: true -> mỗi epoch cắt ngẫu nhiên trên toàn ảnh.
+  - Bản sao file trước khi sửa: thư mục _sao_luu_truoc_full_anh/
+
+ẢNH KÍCH THƯỚC BẤT KỲ + LIÊN KẾT CÁC MẢNH (MIL) — cập nhật
+  Cách hoạt động:
+  - Ảnh bao nhiêu pixel cũng được: chia thành các mảnh 256x256 phủ kín toàn ảnh (không thu nhỏ; ảnh < 256 được đệm phản chiếu).
+  - Mô hình MIL (run có đuôi _mil): mỗi mảnh -> vector đặc trưng; lớp CHÚ Ý (attention) học trọng số cho từng mảnh
+    trong CÙNG ảnh, cộng có trọng số -> 1 điểm cho cả ảnh. Train bằng nhãn của ảnh nên mô hình tự học mảnh nào có bằng chứng.
+  - Khi train: mỗi ảnh lấy tối đa 4 mảnh ngẫu nhiên trên toàn ảnh mỗi bước (train.mil.tiles_train trong config.yaml).
+  Train + test lại (trên máy có GPU và dữ liệu, run cũ giữ nguyên, run mới đuôi _mil):
+      chay_train_mil.bat                                   (cả 10 run, ~20 giờ trên GTX 1650)
+      chay_train_mil.bat --runs VIT3_all_vrex_select VIT3_all_vrex_final_s0     (chỉ mô hình chính, ~4 giờ)
+      chay_train_mil.bat --dry-run                         (xem kế hoạch, không chạy)
+    Kết quả test: runs/<run>_mil.../eval_tiles_clean.json ; bảng: python -m src.evaluate tables --out paper/tables
+  Demo (chay_demo.bat): tự chọn mô hình chính (ưu tiên bản _mil) + CLIP + RGB để so sánh; trang demo.html tô màu
+    từng mảnh theo điểm riêng, viền đen 3 mảnh mô hình MIL chú ý nhiều nhất.

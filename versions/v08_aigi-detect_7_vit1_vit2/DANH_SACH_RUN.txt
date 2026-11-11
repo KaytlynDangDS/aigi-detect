@@ -1,0 +1,18 @@
+﻿CÁC RUN ĐÃ TRAIN (thư mục aigi-detect_7, profile vitnhanh) — giải nén CẢ 2 file zip vào cùng một chỗ
+=====================================================================================================
+Phần 1 (aigi_7_phan1_code_vit1_vit2.zip): toàn bộ code + demo + bảng kết quả (paper/vit) và
+  runs/VIT1_rgb_deb_s0      GĐ1 ViT chỉ RGB (dữ liệu sạch)
+  runs/VIT2_wpt_deb_s0      GĐ2 ViT trên wavelet 16 dải
+  runs/VIT2_hh_deb_s0       GĐ2 ViT trên HH
+  runs/VIT2_npr_deb_s0      GĐ2 ViT trên NPR
+  runs/VIT2_fft_deb_s0      GĐ2 chỉ Fourier (LƯU Ý: không có thân ViT - chỉ lớp tuyến tính)
+  runs/VIT2_clip_deb_s0     GĐ2 chỉ CLIP    (LƯU Ý: không có thân ViT - ~ CLIP linear probe)
+Phần 2 (aigi_7_phan2_vit3.zip):
+  runs/VIT1_rgb_raw_s0          GĐ1 ViT chỉ RGB (dữ liệu gốc, để tính DROP)
+  runs/VIT3_all_erm_s0          GĐ3 ViT + tất cả đặc trưng, ERM
+  runs/VIT3_all_vrex_select     GĐ3 chọn cổng + V-REx
+  runs/VIT3_all_vrex_final_s0   GĐ3 ViT + tất cả + V-REx (mô hình dùng cho demo)
+  runs/run_all.log              log toàn bộ quá trình chạy
+
+Mỗi run: final.pt (trọng số), config.json, result.json, train.log, eval_clean.json, preds_*.npz (dự đoán trên test).
+Demo: chay_demo.bat (cần có runs/VIT3_all_vrex_final_s0 từ phần 2). Hướng dẫn: HUONG_DAN_DEMO.txt

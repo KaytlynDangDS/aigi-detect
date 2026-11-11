@@ -1,0 +1,18 @@
+﻿DEMO PHÁT HIỆN ẢNH DO AI TẠO (ViT + đặc trưng + phạt V-REx)
+==========================================================
+
+1. Giải nén, bấm đúp chay_demo.bat
+   - Lần đầu: tự tạo .venv, cài thư viện, tải CLIP ViT-L/14 (~900 MB) -> cần Internet.
+   - Chạy trên ảnh mẫu trong demo_anh/ và mở demo.html.
+2. Muốn thử ảnh của bạn: kéo thả file ảnh (hoặc thư mục ảnh) vào chay_demo.bat.
+   Hoặc trong terminal:  python -m src.demo --run VIT3_all_vrex_final_s0 --images anh.jpg thu_muc/ --html demo.html
+
+Mô hình: runs/VIT3_all_vrex_final_s0/final.pt
+  - Thân ViT-S, 28 nhóm đặc trưng (RGB, wavelet, HH, NPR, Fourier, CLIP), train trên SD1.4 (dữ liệu đã khử thiên lệch)
+    + 3 môi trường mô phỏng (upsample, VAE SD, VAE SDXL), phạt V-REx.
+  - Ngưỡng quyết định 0,44 (chọn trên tập VAL lúc train).
+  - Test sạch (600 ảnh mỗi generator): AUROC unseen 97,7 | Acc unseen 88,0 (xem paper/vit/).
+
+Lưu ý khi trình bày:
+  - Mô hình học trên ảnh JPEG; ảnh AI dạng PNG gốc (chưa nén) cho kết quả kém hơn (AUROC unseen test gốc 92,3).
+  - Thư mục demo_anh hiện có 8 ảnh, mô hình đoán đúng 5/8 (sai: ảnh AI SD1.4 và ADM, một ảnh thật) -> nên chọn lại ảnh mẫu trước khi trình chiếu.
