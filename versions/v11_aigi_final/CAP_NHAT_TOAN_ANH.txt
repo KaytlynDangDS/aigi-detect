@@ -1,0 +1,28 @@
+CẬP NHẬT: CHẠY TRÊN ẢNH KÍCH THƯỚC BẤT KỲ, KHÔNG CẮT ẢNH (chế độ "full")
+=======================================================================
+Chép đè các file sau vào thư mục project trên máy train (giữ nguyên config.yaml, lists/, runs/ của máy đó):
+  src/models.py  src/data.py  src/train.py  src/evaluate.py  src/demo.py  src/features.py
+  train_mil.py   chay_train_mil.bat
+
+Cách hoạt động (chế độ full):
+  1. Ảnh giữ nguyên kích thước, không cắt, không thu nhỏ (chỉ đệm phản chiếu ở mép phải/dưới cho đủ 256 và chia hết cho 4).
+  2. RGB / HH / WPT / NPR tính trên CẢ ẢNH -> bản đồ đặc trưng [C, H/4, W/4].
+  3. Cửa sổ 256x256 (64x64 trên bản đồ) TRƯỢT bước 128 px (chồng lấn 50%) -> ViT-S/4 -> vector mỗi cửa sổ.
+  4. FFT (có cửa sổ Hann) và CLIP tính trên CẢ ẢNH -> vector toàn cục, ghép vào mọi cửa sổ.
+  5. Lớp chú ý liên kết các cửa sổ của cùng ảnh -> 1 điểm AI cho cả ảnh.
+  Khi train: mỗi ảnh lấy 4 cửa sổ ngẫu nhiên mỗi bước (8 ảnh/bước với batch 32). Khi test: dùng mọi cửa sổ.
+  Embedding CLIP toàn ảnh được nhớ lại trong <cache>/clip_full_ViT-L-14.pt (lần đầu chậm hơn).
+
+Chạy (run cũ và run _mil giữ nguyên, run mới đuôi _full):
+  chay_train_mil.bat --dry-run                                        xem kế hoạch
+  chay_train_mil.bat --runs VIT3_all_vrex_select VIT3_all_vrex_final_s0   mô hình chính trước
+  chay_train_mil.bat                                                  cả 10 run
+  Tuỳ chọn: --stride 256 (không chồng lấn, nhanh hơn) | --tiles-train 2 (ít cửa sổ/ảnh khi train, nhanh hơn)
+Kết quả test: runs/<run>_full.../eval_tiles_clean.json. Demo (chay_demo.bat) tự ưu tiên run _full.
+
+Không bắt buộc sửa config.yaml (train_mil.py tự bật chế độ full). Nếu muốn train trực tiếp bằng src.train,
+thêm vào config.yaml, trong train.mil:
+    feature_mode: full
+    stride: 128
+    windows_train: 4
+    fft_window: true

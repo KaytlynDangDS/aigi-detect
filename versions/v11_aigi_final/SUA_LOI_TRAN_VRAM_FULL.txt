@@ -1,0 +1,16 @@
+SỬA LỖI TRÀN VRAM KHI TRAIN CHẾ ĐỘ TOÀN ẢNH (09/11/2026, trong lúc chạy chay_train_mil.bat)
+=========================================================================================
+Hiện tượng: run VIT3_all_erm_full_s0 (đủ 6 đặc trưng) chạy 0,4 ảnh/s (~7 giờ/epoch) dù GPU 100%.
+Nguyên nhân (đo bằng torch.cuda.max_memory_allocated trên batch thật):
+  - Cache CLIP toàn ảnh (cache/clip_full_ViT-L-14.pt) chưa đủ mọi ảnh train (run _clip lấy mẫu ngẫu nhiên có lặp),
+    nên gặp ảnh thiếu là encoder CLIP ViT-L/14 fp32 (~1,7 GB) được nạp lên GPU và nằm đó suốt run.
+  - 1,7 GB (CLIP) + 2,4 GB (activation thân ViT, 32 cửa sổ) > 4 GB -> Windows đẩy sang RAM (shared GPU memory 2,8 GB)
+    -> chậm ~20 lần. Các run chỉ 1 đặc trưng (không CLIP) không bị.
+Sửa (kết quả số học KHÔNG đổi):
+  1. src/features.py  FullClipCache.prefill(rows): tính trước embedding cho mọi ảnh train + VAL còn thiếu
+     (ảnh thu nhỏ 224, không tăng cường, giống lúc test), lưu cache; FullClipCache.release(): giải phóng encoder.
+  2. src/train.py: gọi fclip.prefill(...) sau build_val_sets, và fclip.release() đầu mỗi epoch.
+  3. src/models.py  FullImageMIL._fused_map: gradient checkpointing khi train (không giữ activation của
+     compute_groups + 21 stem trên cả ảnh; tính lại ở backward). Đã kiểm tra logit/gradient y hệt bản gốc (sai lệch 0).
+Đo lại: đỉnh VRAM 2,7 GB, 1,2 s/bước (trước 4,3 GB, 17-24 s/bước).
+Bản gốc trước khi sửa: src/*.bak_truoc_ckpt, src/*.bak_truoc_prefill. Bản vá gốc nằm ở ../../aigi_cap_nhat_toan_anh.
