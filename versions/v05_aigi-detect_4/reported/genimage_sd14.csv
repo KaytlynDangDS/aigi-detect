@@ -1,0 +1,32 @@
+method,venue,source_paper,table_id,train_setting,metric,Midjourney,SDv1.4,SDv1.5,ADM,GLIDE,Wukong,VQDM,BigGAN,Mean,canonical,note
+ResNet-50,CVPR 2016,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,54.9,99.9,99.7,53.5,61.9,98.2,56.6,52.0,72.1,1,
+DeiT-S,ICML 2021,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,55.6,99.9,99.8,49.8,58.1,98.9,56.9,53.5,71.6,1,
+Swin-T,ICCV 2021,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,62.1,99.9,99.8,49.8,67.6,99.1,62.3,57.6,74.8,1,
+CNNSpot,CVPR 2020,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,52.8,96.3,95.9,50.1,39.8,78.6,53.4,46.8,64.2,1,DRCT T2 báo khác (74.62): baseline do DRCT tự chạy lại
+Spec,WIFS 2019,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,52.0,99.4,99.2,49.7,49.8,94.8,55.6,49.8,68.8,1,
+F3Net,ECCV 2020,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,50.1,99.9,99.9,49.9,50.0,99.9,49.9,49.9,68.7,1,DRCT T2 báo khác (73.51)
+GramNet,CVPR 2020,GenImage (arXiv 2306.08571),Table 3,SD1.4,Acc,54.2,99.2,99.1,50.3,54.6,98.9,50.8,51.7,69.9,1,DRCT T2 báo khác (72.27)
+UnivFD,CVPR 2023,DRCT (ICML 2024),Table 2,SD1.4,Acc,91.46,96.41,96.14,58.07,73.40,94.53,67.83,57.72,79.45,1,3 bài báo 3 kết quả khác nhau (DRCT 79.45; C2P-CLIP 88.8; AIDE 73.29) -> nên dùng kết quả tự chạy B_univfd
+UnivFD,CVPR 2023,C2P-CLIP (arXiv 2408.09647),Table 3,SD1.4,Acc,93.9,96.4,96.2,71.9,85.4,94.3,81.6,90.5,88.8,0,C2P-CLIP tự chạy lại
+UnivFD,CVPR 2023,AIDE (arXiv 2406.19435),Table 4,SD1.4,Acc,73.20,84.20,84.00,55.20,76.90,75.60,56.90,80.30,73.29,0,không rõ nguồn
+NPR,CVPR 2024,C2P-CLIP (arXiv 2408.09647),Table 3,SD1.4,Acc,81.0,98.2,97.9,76.9,89.8,96.9,84.1,84.2,88.6,1,C2P-CLIP chạy lại; Effort T9 cùng số
+NPR (README),CVPR 2024,NPR GitHub README,GenImage table,SD1.4,Acc,91.7,,94.4,87.8,93.2,94.0,88.7,80.7,90.1,0,checkpoint chính thức SD1.4 (seed 70; translate-duplicate); trung bình 7 bộ sinh (không có SDv1.4)
+NPR (README),CVPR 2024,NPR GitHub README,GenImage table,SD1.4,AP,97.9,,99.9,96.0,99.1,99.7,96.1,89.8,96.9,0,như trên
+FreqNet,AAAI 2024,C2P-CLIP (arXiv 2408.09647),Table 3,SD1.4,Acc,89.6,98.8,98.6,66.8,86.5,97.3,75.8,81.4,86.8,1,C2P-CLIP chạy lại; Effort T9 cùng số
+FatFormer,CVPR 2024,C2P-CLIP (arXiv 2408.09647),Table 3,SD1.4,Acc,92.7,100.0,99.9,75.9,88.0,99.9,98.8,55.8,88.9,1,C2P-CLIP chạy lại; Effort T9 cùng số
+DIRE,ICCV 2023,DRCT (ICML 2024),Table 2,SD1.4,Acc,50.40,99.99,99.92,52.32,67.23,99.98,50.10,49.99,71.24,1,AIDE T4 báo 70.66
+DIRE,ICCV 2023,AIDE (arXiv 2406.19435),Table 4,SD1.4,Acc,60.20,99.90,99.80,50.90,55.00,99.20,50.10,50.20,70.66,0,
+GenDet,arXiv 2023,AIDE (arXiv 2406.19435),Table 4,SD1.4,Acc,89.60,96.10,96.10,58.00,78.40,92.80,66.50,75.00,81.56,1,
+PatchCraft,arXiv 2023,AIDE (arXiv 2406.19435),Table 4,SD1.4,Acc,79.00,89.50,89.30,77.30,78.40,89.30,83.70,72.40,82.30,1,trung bình in 82.30; tính lại từ ô = 82.36 (lỗi trong bài gốc)
+De-fake,CCS 2023,DRCT (ICML 2024),Table 2,SD1.4,Acc,79.88,98.65,98.62,71.57,78.05,98.42,78.31,74.37,84.73,1,
+CLIP/RN50,ICML 2021,DRCT (ICML 2024),Table 2,SD1.4,Acc,83.30,99.97,99.89,54.55,57.37,99.52,57.90,50.00,75.31,1,
+ConvNeXt-B,CVPR 2022,DRCT (ICML 2024),Table 2,SD1.4,Acc,83.55,99.99,99.92,51.75,56.27,99.92,58.41,50.00,74.98,1,
+DRCT/ConvB,ICML 2024,DRCT (ICML 2024),Table 2,SD1.4,Acc,94.63,99.88,99.82,61.78,65.92,99.91,74.88,59.81,82.08,1,BigGAN sửa 58.81 -> 59.81 theo README chính thức (trung bình in sẵn 82.08 khớp 59.81)
+DRCT/UnivFD,ICML 2024,DRCT (ICML 2024),Table 2,SD1.4,Acc,91.50,95.01,94.41,79.42,89.18,94.67,90.03,81.67,89.49,1,
+AIDE,ICLR 2025,AIDE (arXiv 2406.19435),Table 4,SD1.4,Acc,79.38,99.74,99.76,78.54,91.82,98.65,80.26,66.89,86.88,1,
+C2P-CLIP,AAAI 2025,C2P-CLIP (arXiv 2408.09647),Table 3,SD1.4,Acc,88.2,90.9,97.9,96.4,99.0,98.8,96.5,98.7,95.8,1,biến thể prompt (Deepfake; Camera); ô SDv1.4 = 90.9 cần đối chiếu PDF trước khi trích
+C2P-CLIP (Trump/Biden),AAAI 2025,C2P-CLIP (arXiv 2408.09647),Table 3,SD1.4,Acc,82.2,95.1,95.5,95.1,98.9,98.7,93.8,98.3,94.7,0,biến thể prompt khác
+Effort,ICML 2025,Effort (arXiv 2411.15633),Table 9 (Appendix A.1),SD1.4,Acc,82.4,99.8,99.8,78.7,93.3,97.4,91.7,77.6,91.1,1,trung bình in 91.1 nhưng 8 ô trung bình = 90.09 (lỗi trong bài gốc; đã đối chiếu ảnh bảng trong repo)
+PPL (CLIP),ICLR 2026,PPL (arXiv 2504.01396),Table 1,SD1.4,Acc,,,,,,,,,97.2,1,CHỈ có trung bình; chép số từng bộ sinh từ Table 1 trước khi dùng
+PPL (DINOv2),ICLR 2026,PPL (arXiv 2504.01396),Table 1,SD1.4,Acc,,,,,,,,,95.9,0,CHỈ có trung bình
+IAPL,CVPR 2026,IAPL (arXiv 2508.01603),Table 3,SD1.4,Acc,,,,,,,,,96.7,1,CHỈ có trung bình; chép số từng bộ sinh từ Table 3 trước khi dùng
