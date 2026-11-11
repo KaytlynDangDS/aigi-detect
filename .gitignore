@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+aigi-data/
+data/
+cache/
+# final.pt được ghép lại từ các file .part bằng ghep_trong_so.py
+final.pt

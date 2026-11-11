@@ -1,0 +1,23 @@
+# Cài PyTorch có CUDA TRƯỚC theo lệnh trên https://pytorch.org (chọn đúng phiên bản CUDA của máy), ví dụ:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# rồi: pip install -r requirements.txt
+timm>=1.0
+open_clip_torch>=2.24
+diffusers>=0.30
+transformers>=4.40
+accelerate
+safetensors
+huggingface_hub
+scikit-learn  # tuỳ chọn: nếu không import được (DLL bị chặn), code tự dùng src/skfallback.py
+scipy
+numpy
+pillow
+matplotlib
+pyyaml
+tqdm
+# chuẩn bị dữ liệu (src/prepare_data.py)
+datasets>=2.19
+pyarrow
+requests
+gdown
+# tuỳ chọn: bitsandbytes (train.optim=adamw8bit, chỉ Linux/WSL hoặc bản Windows mới)

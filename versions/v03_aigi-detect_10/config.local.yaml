@@ -1,0 +1,29 @@
+# TỰ ĐỘNG tạo bởi src.prepare_data — đường dẫn dữ liệu trên máy này (ghi đè config.yaml)
+paths:
+  data_root: C:/Users/OS_MAY_002/Downloads/aigi-detect_2/aigi-data
+  cache: C:/Users/OS_MAY_002/Downloads/aigi-detect_2/aigi-data/cache
+  runs: C:/Users/OS_MAY_002/Downloads/aigi-detect_2/aigi-data/runs
+sim:
+  n_per_family: 10000
+cache:
+  use: false
+main:
+  data: debiased
+train:
+  keep_last: false
+genimage:
+  root: D:/aigi-data/raw/genimage
+  generators:
+    sd14: _arrow/sd14
+    sd15: _arrow/sd15
+    mj: _arrow/mj
+    adm: _arrow/adm
+    glide: _arrow/glide
+    wukong: _arrow/wukong
+    vqdm: _arrow/vqdm
+    biggan: _arrow/biggan
+  clean_train_dir: _clean/sd14/train
+test_benchmarks:
+  openfake: D:/aigi-data/raw/test/openfake
+real_pool:
+  imagenet: D:/aigi-data/raw/genimage/_arrow/sd14/train/nature
