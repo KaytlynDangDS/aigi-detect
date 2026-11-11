@@ -1,0 +1,78 @@
+{
+  "exp": "VIT3_all_vrex_final_full_s0",
+  "commit": "unknown",
+  "envs": [
+    "upsample",
+    "vae_sd",
+    "vae_sdxl",
+    "gen:genimage_sd14_train"
+  ],
+  "n_train": 33108,
+  "params": 21768252,
+  "groups": [
+    "rgb",
+    "hh1",
+    "wpt_LL-LL",
+    "wpt_LL-LH",
+    "wpt_LL-HL",
+    "wpt_LL-HH",
+    "wpt_LH-LL",
+    "wpt_LH-LH",
+    "wpt_LH-HL",
+    "wpt_LH-HH",
+    "wpt_HL-LL",
+    "wpt_HL-LH",
+    "wpt_HL-HL",
+    "wpt_HL-HH",
+    "wpt_HH-LL",
+    "wpt_HH-LH",
+    "wpt_HH-HL",
+    "npr",
+    "fft_b0",
+    "fft_b1",
+    "fft_b2",
+    "fft_b4",
+    "fft_b5",
+    "fft_b6",
+    "fft_b7",
+    "clip"
+  ],
+  "gates": {},
+  "gate_hist": [
+    {},
+    {},
+    {}
+  ],
+  "test": {},
+  "penalty": "erm",
+  "precision": "fp32",
+  "train_time_s": 9955.3,
+  "peak_mem_gb": 3.02,
+  "keep_random": false,
+  "val_score": 0.6389666666666667,
+  "best_epoch": 1,
+  "val_hist": [
+    {
+      "epoch": 0,
+      "weights": "raw",
+      "indomain": 0.9679312035869413,
+      "holdout": 0.5651333333333334
+    },
+    {
+      "epoch": 1,
+      "weights": "raw",
+      "indomain": 0.9919784223062912,
+      "holdout": 0.6389666666666667
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "indomain": 0.9936948297604036,
+      "holdout": 0.6297777777777779
+    }
+  ],
+  "val_holdout_env": "vae_flux",
+  "val_threshold": 0.4183816909790039,
+  "ema": 0.999,
+  "head_lr_mult": 5.0
+}

@@ -1,0 +1,262 @@
+{
+  "paths": {
+    "data_root": "data",
+    "lists": "lists",
+    "cache": "data/cache",
+    "runs": "runs"
+  },
+  "genimage": {
+    "root": "D:/aigi-data/raw/genimage",
+    "generators": {
+      "sd14": "_arrow/sd14",
+      "sd15": "_arrow/sd15",
+      "mj": "_arrow/mj",
+      "adm": "_arrow/adm",
+      "glide": "_arrow/glide",
+      "wukong": "_arrow/wukong",
+      "vqdm": "_arrow/vqdm",
+      "biggan": "_arrow/biggan"
+    },
+    "fake_dir": "ai",
+    "real_dir": "nature",
+    "hard4": [
+      "adm",
+      "glide",
+      "vqdm",
+      "biggan"
+    ],
+    "train_generator": "sd14",
+    "val_frac": 0.05,
+    "max_train_per_class": null,
+    "max_clean_per_class": null,
+    "clean_train_dir": "_clean/sd14/train"
+  },
+  "forensynths": {
+    "root": "D:/aigi-data/raw/forensynths",
+    "classes": [
+      "car",
+      "cat",
+      "chair",
+      "horse"
+    ]
+  },
+  "test_benchmarks": {
+    "synthbuster": "D:/aigi-data/raw/test/synthbuster",
+    "openfake": "D:/aigi-data/raw/test/openfake",
+    "chameleon": "D:/aigi-data/raw/test/chameleon",
+    "univfd": "D:/aigi-data/raw/test/univfd",
+    "aigcdetect": "D:/aigi-data/raw/test/aigcdetect",
+    "evalgen": "D:/aigi-data/raw/test/evalgen",
+    "forensynths": "D:/aigi-data/raw/test/forensynths"
+  },
+  "core_benchmarks": [
+    "synthbuster",
+    "openfake",
+    "chameleon"
+  ],
+  "protocol2_benchmarks": [
+    "forensynths",
+    "univfd",
+    "aigcdetect"
+  ],
+  "real_pool": {
+    "imagenet": "D:/aigi-data/raw/genimage/_arrow/sd14/train/nature",
+    "coco": "D:/aigi-data/real_pool/coco/train2017"
+  },
+  "debias": {
+    "jpeg_quality": 96,
+    "real_min_side": 450,
+    "real_max_side": 550,
+    "real_jpeg_quality": 96,
+    "workers": 8
+  },
+  "sim": {
+    "families": [
+      "upsample",
+      "vae_sd",
+      "vae_sdxl",
+      "vae_flux"
+    ],
+    "n_per_family": 10000,
+    "crop": 256,
+    "jpeg_quality": 96,
+    "vae_repos": {
+      "vae_sd": [
+        "stabilityai/sd-vae-ft-mse",
+        null
+      ],
+      "vae_sdxl": [
+        "madebyollin/sdxl-vae-fp16-fix",
+        null
+      ],
+      "vae_sd3": [
+        "stabilityai/stable-diffusion-3-medium-diffusers",
+        "vae"
+      ],
+      "vae_flux": [
+        "ostris/Flex.1-alpha",
+        "vae"
+      ]
+    }
+  },
+  "features": [
+    "rgb",
+    "wpt",
+    "hh",
+    "npr"
+  ],
+  "clip": {
+    "arch": "ViT-L-14",
+    "pretrained": "openai"
+  },
+  "main": {
+    "trunk": "timm:convnext_tiny.fb_in22k",
+    "pretrained": true,
+    "mode": "b",
+    "envs": "all",
+    "vit_trunk": "vit",
+    "baseline_trunk": "resnet50",
+    "data": "debiased"
+  },
+  "tune": {
+    "epochs": 2,
+    "train_frac": 0.3,
+    "steps_per_epoch": null
+  },
+  "train": {
+    "train_list": "genimage_sd14_train",
+    "val_lists": [
+      "genimage_sd14_trainval"
+    ],
+    "val_holdout_env": "vae_flux",
+    "val_max_per_source": 300,
+    "select_by": "auto",
+    "test_lists": [],
+    "mode": "b",
+    "envs": "none",
+    "n_train": "full",
+    "trunk": "vit",
+    "pretrained": true,
+    "img_size": 224,
+    "freeze_backbone": false,
+    "clip_ft_blocks": 2,
+    "width": 32,
+    "crop": 256,
+    "epochs": 3,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "num_workers": 8,
+    "amp": true,
+    "beta": 0.0,
+    "beta_warmup_epochs": 1,
+    "lam": 0.0,
+    "stage": "final",
+    "gate_threshold": 0.5,
+    "aug_prob": 0.1,
+    "ema": 0.999,
+    "head_lr_mult": 5,
+    "steps_per_epoch": null,
+    "seed": 0,
+    "precision": "bf16",
+    "channels_last": true,
+    "compile": false,
+    "optim": "adamw",
+    "select_frac": 0.3,
+    "penalty": "vrex",
+    "dro_eta": 0.01,
+    "keep_random": false,
+    "keep_last": false,
+    "env_suffix": "_s4000",
+    "mil": {
+      "enable": true,
+      "tiles_train": 4,
+      "attn_dim": 128,
+      "feature_mode": "full"
+    },
+    "full_image_crop": true
+  },
+  "cache": {
+    "use": false,
+    "crop_size": 256
+  },
+  "eval": {
+    "batch_size": 64,
+    "crop": 256,
+    "robust": {
+      "jpeg": [
+        95,
+        75,
+        50,
+        30
+      ],
+      "resize": [
+        0.75,
+        0.5,
+        0.25
+      ],
+      "blur": [
+        1,
+        2,
+        3
+      ],
+      "noise": [
+        0.01,
+        0.03
+      ],
+      "social": [
+        true
+      ]
+    },
+    "bootstrap": 1000,
+    "max_per_source_robust": 2000,
+    "sim_overlap": {
+      "seen": [
+        "sd",
+        "stablediffusion",
+        "sdxl",
+        "sd3",
+        "flux",
+        "wukong",
+        "ldm",
+        "latentdiffusion",
+        "mj",
+        "midjourney",
+        "dalle3",
+        "firefly",
+        "imagen",
+        "ideogram",
+        "gptimage",
+        "gpt",
+        "pixart",
+        "playground",
+        "kandinsky",
+        "hunyuan",
+        "recraft",
+        "infinity",
+        "omnigen",
+        "nova",
+        "got"
+      ],
+      "unseen": [
+        "adm",
+        "glide",
+        "vqdm",
+        "biggan",
+        "progan",
+        "stylegan",
+        "stylegan2",
+        "stylegan3",
+        "gaugan",
+        "cyclegan",
+        "stargan",
+        "deepfake",
+        "whichfaceisreal",
+        "dalle2",
+        "dalle",
+        "guided"
+      ]
+    }
+  },
+  "data_variant": "debiased"
+}

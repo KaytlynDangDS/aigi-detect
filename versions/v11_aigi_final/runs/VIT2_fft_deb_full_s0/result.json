@@ -1,0 +1,57 @@
+{
+  "exp": "VIT2_fft_deb_full_s0",
+  "commit": "unknown",
+  "envs": [
+    "gen:genimage_sd14_train"
+  ],
+  "n_train": 9108,
+  "params": 25546,
+  "groups": [
+    "fft_b0",
+    "fft_b1",
+    "fft_b2",
+    "fft_b3",
+    "fft_b4",
+    "fft_b5",
+    "fft_b6",
+    "fft_b7"
+  ],
+  "gates": {},
+  "gate_hist": [
+    {},
+    {},
+    {}
+  ],
+  "test": {},
+  "penalty": "erm",
+  "precision": "fp32",
+  "train_time_s": 801.4,
+  "peak_mem_gb": 0.05,
+  "keep_random": false,
+  "val_score": 0.5085444444444445,
+  "best_epoch": 0,
+  "val_hist": [
+    {
+      "epoch": 0,
+      "weights": "raw",
+      "indomain": 0.8194269300826678,
+      "holdout": 0.5085444444444445
+    },
+    {
+      "epoch": 1,
+      "weights": "raw",
+      "indomain": 0.8469069637102424,
+      "holdout": 0.5085
+    },
+    {
+      "epoch": 2,
+      "weights": "raw",
+      "indomain": 0.8471521647751156,
+      "holdout": 0.5081
+    }
+  ],
+  "val_holdout_env": "vae_flux",
+  "val_threshold": 0.46329110860824585,
+  "ema": 0.999,
+  "head_lr_mult": 5.0
+}

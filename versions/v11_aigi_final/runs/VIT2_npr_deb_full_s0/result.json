@@ -1,0 +1,50 @@
+{
+  "exp": "VIT2_npr_deb_full_s0",
+  "commit": "unknown",
+  "envs": [
+    "gen:genimage_sd14_train"
+  ],
+  "n_train": 9108,
+  "params": 21691043,
+  "groups": [
+    "npr"
+  ],
+  "gates": {},
+  "gate_hist": [
+    {},
+    {},
+    {}
+  ],
+  "test": {},
+  "penalty": "erm",
+  "precision": "fp32",
+  "train_time_s": 4326.0,
+  "peak_mem_gb": 3.05,
+  "keep_random": false,
+  "val_score": 0.5423555555555556,
+  "best_epoch": 1,
+  "val_hist": [
+    {
+      "epoch": 0,
+      "weights": "raw",
+      "indomain": 0.9900168137873055,
+      "holdout": 0.5290555555555555
+    },
+    {
+      "epoch": 1,
+      "weights": "raw",
+      "indomain": 0.9923287095418243,
+      "holdout": 0.5423555555555556
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "indomain": 0.9957264957264956,
+      "holdout": 0.5383888888888889
+    }
+  ],
+  "val_holdout_env": "vae_flux",
+  "val_threshold": 0.7235732674598694,
+  "ema": 0.999,
+  "head_lr_mult": 5.0
+}

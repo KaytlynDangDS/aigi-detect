@@ -1,0 +1,2 @@
+exp_base,all,mean,mean_seen,mean_unseen,univfd/dalle,univfd/glide_100_27,univfd/guided,univfd/ldm_200,mean_std
+P_final,0.103515625,0.1171875,0.0625,0.13541666666666666,0.234375,0.09375,0.078125,0.0625,

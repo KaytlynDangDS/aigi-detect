@@ -1,0 +1,50 @@
+{
+  "exp": "VIT2_clip_deb_full_s0",
+  "commit": "unknown",
+  "envs": [
+    "gen:genimage_sd14_train"
+  ],
+  "n_train": 9108,
+  "params": 66051,
+  "groups": [
+    "clip"
+  ],
+  "gates": {},
+  "gate_hist": [
+    {},
+    {},
+    {}
+  ],
+  "test": {},
+  "penalty": "erm",
+  "precision": "fp32",
+  "train_time_s": 7290.6,
+  "peak_mem_gb": 3.5,
+  "keep_random": false,
+  "val_score": 0.6104777777777778,
+  "best_epoch": 2,
+  "val_hist": [
+    {
+      "epoch": 0,
+      "weights": "raw",
+      "indomain": 0.9952711223203027,
+      "holdout": 0.5988
+    },
+    {
+      "epoch": 1,
+      "weights": "raw",
+      "indomain": 0.9981609920134511,
+      "holdout": 0.6100888888888889
+    },
+    {
+      "epoch": 2,
+      "weights": "raw",
+      "indomain": 0.998160992013451,
+      "holdout": 0.6104777777777778
+    }
+  ],
+  "val_holdout_env": "vae_flux",
+  "val_threshold": 0.5347774624824524,
+  "ema": 0.999,
+  "head_lr_mult": 5.0
+}

@@ -1,0 +1,161 @@
+12:08:07 | INFO | Thiết bị: cuda | commit unknown
+12:08:09 | INFO | Mô hình vit | 21.69M tham số train được | nhóm: ['rgb']
+12:08:09 | INFO | Train: 9108 ảnh | môi trường ['gen:genimage_sd14_train'] | {(0, 0): 4459, (0, 1): 4649}
+12:08:09 | INFO | Toàn ảnh (không cắt): đặc trưng tính trên cả ảnh, cửa sổ 256x256 trượt bước 128 px, mỗi ảnh tối đa 4 cửa sổ/bước khi train, 8 ảnh/bước, FFT + CLIP trên cả ảnh, gộp bằng attention
+12:08:09 | INFO | Độ chính xác khi train: fp32
+12:08:59 | INFO | ep 1/3 it 1/1139 loss 0.7382 beta 0.0
+12:09:26 | INFO | ep 1/3 it 26/1139 loss 0.6531 beta 0.0 | 3 ảnh/s | epoch còn ~55 phút
+12:09:53 | INFO | ep 1/3 it 51/1139 loss 0.6113 beta 0.0 | 4 ảnh/s | epoch còn ~37 phút
+12:10:20 | INFO | ep 1/3 it 76/1139 loss 0.4039 beta 0.0 | 5 ảnh/s | epoch còn ~31 phút
+12:10:47 | INFO | ep 1/3 it 101/1139 loss 0.7281 beta 0.0 | 5 ảnh/s | epoch còn ~27 phút
+12:11:13 | INFO | ep 1/3 it 126/1139 loss 0.3185 beta 0.0 | 5 ảnh/s | epoch còn ~25 phút
+12:11:37 | INFO | ep 1/3 it 151/1139 loss 0.3297 beta 0.0 | 6 ảnh/s | epoch còn ~23 phút
+12:12:02 | INFO | ep 1/3 it 176/1139 loss 0.7418 beta 0.0 | 6 ảnh/s | epoch còn ~21 phút
+12:12:27 | INFO | ep 1/3 it 201/1139 loss 0.1804 beta 0.0 | 6 ảnh/s | epoch còn ~20 phút
+12:12:51 | INFO | ep 1/3 it 226/1139 loss 0.2980 beta 0.0 | 6 ảnh/s | epoch còn ~19 phút
+12:13:16 | INFO | ep 1/3 it 251/1139 loss 0.3755 beta 0.0 | 7 ảnh/s | epoch còn ~18 phút
+12:13:41 | INFO | ep 1/3 it 276/1139 loss 0.7177 beta 0.0 | 7 ảnh/s | epoch còn ~17 phút
+12:14:06 | INFO | ep 1/3 it 301/1139 loss 0.1927 beta 0.0 | 7 ảnh/s | epoch còn ~17 phút
+12:14:31 | INFO | ep 1/3 it 326/1139 loss 0.6816 beta 0.0 | 7 ảnh/s | epoch còn ~16 phút
+12:14:56 | INFO | ep 1/3 it 351/1139 loss 0.4056 beta 0.0 | 7 ảnh/s | epoch còn ~15 phút
+12:15:21 | INFO | ep 1/3 it 376/1139 loss 0.4114 beta 0.0 | 7 ảnh/s | epoch còn ~15 phút
+12:15:46 | INFO | ep 1/3 it 401/1139 loss 0.4481 beta 0.0 | 7 ảnh/s | epoch còn ~14 phút
+12:16:11 | INFO | ep 1/3 it 426/1139 loss 0.5262 beta 0.0 | 7 ảnh/s | epoch còn ~13 phút
+12:16:36 | INFO | ep 1/3 it 451/1139 loss 0.3727 beta 0.0 | 7 ảnh/s | epoch còn ~13 phút
+12:17:01 | INFO | ep 1/3 it 476/1139 loss 0.4793 beta 0.0 | 7 ảnh/s | epoch còn ~12 phút
+12:17:25 | INFO | ep 1/3 it 501/1139 loss 0.2055 beta 0.0 | 7 ảnh/s | epoch còn ~12 phút
+12:17:50 | INFO | ep 1/3 it 526/1139 loss 0.2297 beta 0.0 | 7 ảnh/s | epoch còn ~11 phút
+12:18:15 | INFO | ep 1/3 it 551/1139 loss 1.1241 beta 0.0 | 7 ảnh/s | epoch còn ~11 phút
+12:18:40 | INFO | ep 1/3 it 576/1139 loss 0.1949 beta 0.0 | 7 ảnh/s | epoch còn ~10 phút
+12:19:05 | INFO | ep 1/3 it 601/1139 loss 0.3099 beta 0.0 | 7 ảnh/s | epoch còn ~10 phút
+12:19:29 | INFO | ep 1/3 it 626/1139 loss 0.3276 beta 0.0 | 7 ảnh/s | epoch còn ~9 phút
+12:19:54 | INFO | ep 1/3 it 651/1139 loss 0.3004 beta 0.0 | 7 ảnh/s | epoch còn ~9 phút
+12:20:20 | INFO | ep 1/3 it 676/1139 loss 0.5120 beta 0.0 | 7 ảnh/s | epoch còn ~8 phút
+12:20:45 | INFO | ep 1/3 it 701/1139 loss 0.2436 beta 0.0 | 7 ảnh/s | epoch còn ~8 phút
+12:21:10 | INFO | ep 1/3 it 726/1139 loss 0.3929 beta 0.0 | 7 ảnh/s | epoch còn ~7 phút
+12:21:35 | INFO | ep 1/3 it 751/1139 loss 0.1824 beta 0.0 | 7 ảnh/s | epoch còn ~7 phút
+12:22:00 | INFO | ep 1/3 it 776/1139 loss 0.2428 beta 0.0 | 7 ảnh/s | epoch còn ~6 phút
+12:22:25 | INFO | ep 1/3 it 801/1139 loss 0.8497 beta 0.0 | 7 ảnh/s | epoch còn ~6 phút
+12:22:50 | INFO | ep 1/3 it 826/1139 loss 0.3880 beta 0.0 | 7 ảnh/s | epoch còn ~6 phút
+12:23:15 | INFO | ep 1/3 it 851/1139 loss 0.1054 beta 0.0 | 8 ảnh/s | epoch còn ~5 phút
+12:23:40 | INFO | ep 1/3 it 876/1139 loss 0.1014 beta 0.0 | 8 ảnh/s | epoch còn ~5 phút
+12:24:04 | INFO | ep 1/3 it 901/1139 loss 0.2812 beta 0.0 | 8 ảnh/s | epoch còn ~4 phút
+12:24:29 | INFO | ep 1/3 it 926/1139 loss 0.6021 beta 0.0 | 8 ảnh/s | epoch còn ~4 phút
+12:24:55 | INFO | ep 1/3 it 951/1139 loss 0.2110 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+12:25:20 | INFO | ep 1/3 it 976/1139 loss 1.0488 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+12:25:45 | INFO | ep 1/3 it 1001/1139 loss 0.2678 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+12:26:10 | INFO | ep 1/3 it 1026/1139 loss 0.2049 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+12:26:35 | INFO | ep 1/3 it 1051/1139 loss 0.2106 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+12:26:59 | INFO | ep 1/3 it 1076/1139 loss 0.1410 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+12:27:25 | INFO | ep 1/3 it 1101/1139 loss 0.3209 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+12:27:50 | INFO | ep 1/3 it 1126/1139 loss 0.9869 beta 0.0 | 8 ảnh/s | epoch còn ~0 phút
+12:28:03 | INFO | ep 1/3 it 1139/1139 loss 0.1593 beta 0.0 | 8 ảnh/s | epoch còn ~0 phút
+12:28:03 | INFO | Epoch 0: loss 0.3864 | loss theo môi trường {'gen:genimage_sd14_train': 0.38643784554474075} | 1194s
+12:32:57 | INFO | VAL epoch 0 (EMA): {'indomain': 0.9854805940871514, 'holdout': 0.4958444444444444}
+12:32:57 | INFO | VAL epoch 0: {'indomain': 0.9895088972957825, 'holdout': 0.5298111111111111} | tiêu chí holdout=0.5298 (raw)
+12:32:59 | INFO | ep 2/3 it 1/1139 loss 0.1562 beta 0.0
+12:33:24 | INFO | ep 2/3 it 26/1139 loss 0.6561 beta 0.0 | 8 ảnh/s | epoch còn ~19 phút
+12:33:48 | INFO | ep 2/3 it 51/1139 loss 0.2670 beta 0.0 | 8 ảnh/s | epoch còn ~18 phút
+12:34:13 | INFO | ep 2/3 it 76/1139 loss 0.8904 beta 0.0 | 8 ảnh/s | epoch còn ~18 phút
+12:34:38 | INFO | ep 2/3 it 101/1139 loss 0.0286 beta 0.0 | 8 ảnh/s | epoch còn ~17 phút
+12:35:03 | INFO | ep 2/3 it 126/1139 loss 1.0224 beta 0.0 | 8 ảnh/s | epoch còn ~17 phút
+12:35:28 | INFO | ep 2/3 it 151/1139 loss 0.5090 beta 0.0 | 8 ảnh/s | epoch còn ~16 phút
+12:35:52 | INFO | ep 2/3 it 176/1139 loss 0.2434 beta 0.0 | 8 ảnh/s | epoch còn ~16 phút
+12:36:17 | INFO | ep 2/3 it 201/1139 loss 0.7654 beta 0.0 | 8 ảnh/s | epoch còn ~16 phút
+12:36:42 | INFO | ep 2/3 it 226/1139 loss 0.1058 beta 0.0 | 8 ảnh/s | epoch còn ~15 phút
+12:37:07 | INFO | ep 2/3 it 251/1139 loss 0.8383 beta 0.0 | 8 ảnh/s | epoch còn ~15 phút
+12:37:32 | INFO | ep 2/3 it 276/1139 loss 0.1989 beta 0.0 | 8 ảnh/s | epoch còn ~14 phút
+12:37:56 | INFO | ep 2/3 it 301/1139 loss 0.5583 beta 0.0 | 8 ảnh/s | epoch còn ~14 phút
+12:38:21 | INFO | ep 2/3 it 326/1139 loss 0.1679 beta 0.0 | 8 ảnh/s | epoch còn ~13 phút
+12:38:46 | INFO | ep 2/3 it 351/1139 loss 0.0447 beta 0.0 | 8 ảnh/s | epoch còn ~13 phút
+12:39:10 | INFO | ep 2/3 it 376/1139 loss 0.0623 beta 0.0 | 8 ảnh/s | epoch còn ~13 phút
+12:39:35 | INFO | ep 2/3 it 401/1139 loss 0.0651 beta 0.0 | 8 ảnh/s | epoch còn ~12 phút
+12:39:59 | INFO | ep 2/3 it 426/1139 loss 0.3547 beta 0.0 | 8 ảnh/s | epoch còn ~12 phút
+12:40:24 | INFO | ep 2/3 it 451/1139 loss 0.0786 beta 0.0 | 8 ảnh/s | epoch còn ~11 phút
+12:40:49 | INFO | ep 2/3 it 476/1139 loss 0.2454 beta 0.0 | 8 ảnh/s | epoch còn ~11 phút
+12:41:13 | INFO | ep 2/3 it 501/1139 loss 0.4464 beta 0.0 | 8 ảnh/s | epoch còn ~11 phút
+12:41:38 | INFO | ep 2/3 it 526/1139 loss 0.0314 beta 0.0 | 8 ảnh/s | epoch còn ~10 phút
+12:42:02 | INFO | ep 2/3 it 551/1139 loss 0.0639 beta 0.0 | 8 ảnh/s | epoch còn ~10 phút
+12:42:27 | INFO | ep 2/3 it 576/1139 loss 0.2621 beta 0.0 | 8 ảnh/s | epoch còn ~9 phút
+12:42:51 | INFO | ep 2/3 it 601/1139 loss 0.0655 beta 0.0 | 8 ảnh/s | epoch còn ~9 phút
+12:43:16 | INFO | ep 2/3 it 626/1139 loss 0.4478 beta 0.0 | 8 ảnh/s | epoch còn ~8 phút
+12:43:40 | INFO | ep 2/3 it 651/1139 loss 0.1406 beta 0.0 | 8 ảnh/s | epoch còn ~8 phút
+12:44:05 | INFO | ep 2/3 it 676/1139 loss 0.4156 beta 0.0 | 8 ảnh/s | epoch còn ~8 phút
+12:44:29 | INFO | ep 2/3 it 701/1139 loss 0.6928 beta 0.0 | 8 ảnh/s | epoch còn ~7 phút
+12:44:54 | INFO | ep 2/3 it 726/1139 loss 0.0982 beta 0.0 | 8 ảnh/s | epoch còn ~7 phút
+12:45:18 | INFO | ep 2/3 it 751/1139 loss 0.2134 beta 0.0 | 8 ảnh/s | epoch còn ~6 phút
+12:45:43 | INFO | ep 2/3 it 776/1139 loss 0.0827 beta 0.0 | 8 ảnh/s | epoch còn ~6 phút
+12:46:07 | INFO | ep 2/3 it 801/1139 loss 0.3239 beta 0.0 | 8 ảnh/s | epoch còn ~6 phút
+12:46:32 | INFO | ep 2/3 it 826/1139 loss 0.0322 beta 0.0 | 8 ảnh/s | epoch còn ~5 phút
+12:46:56 | INFO | ep 2/3 it 851/1139 loss 0.2009 beta 0.0 | 8 ảnh/s | epoch còn ~5 phút
+12:47:21 | INFO | ep 2/3 it 876/1139 loss 0.0279 beta 0.0 | 8 ảnh/s | epoch còn ~4 phút
+12:47:45 | INFO | ep 2/3 it 901/1139 loss 0.0746 beta 0.0 | 8 ảnh/s | epoch còn ~4 phút
+12:48:10 | INFO | ep 2/3 it 926/1139 loss 0.5311 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+12:48:34 | INFO | ep 2/3 it 951/1139 loss 0.2638 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+12:48:59 | INFO | ep 2/3 it 976/1139 loss 0.4617 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+12:49:23 | INFO | ep 2/3 it 1001/1139 loss 0.5037 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+12:49:48 | INFO | ep 2/3 it 1026/1139 loss 0.3217 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+12:50:12 | INFO | ep 2/3 it 1051/1139 loss 0.0451 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+12:50:37 | INFO | ep 2/3 it 1076/1139 loss 0.4531 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+12:51:01 | INFO | ep 2/3 it 1101/1139 loss 0.0547 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+12:51:26 | INFO | ep 2/3 it 1126/1139 loss 0.0894 beta 0.0 | 8 ảnh/s | epoch còn ~0 phút
+12:51:39 | INFO | ep 2/3 it 1139/1139 loss 0.4978 beta 0.0 | 8 ảnh/s | epoch còn ~0 phút
+12:51:39 | INFO | Epoch 1: loss 0.2109 | loss theo môi trường {'gen:genimage_sd14_train': 0.21085169880752738} | 1121s
+12:56:23 | INFO | VAL epoch 1 (EMA): {'indomain': 0.9956214095558358, 'holdout': 0.5243333333333333}
+12:56:23 | INFO | VAL epoch 1: {'indomain': 0.9930993414599972, 'holdout': 0.535711111111111} | tiêu chí holdout=0.5357 (raw)
+12:56:24 | INFO | ep 3/3 it 1/1139 loss 0.0191 beta 0.0
+12:56:49 | INFO | ep 3/3 it 26/1139 loss 0.0106 beta 0.0 | 8 ảnh/s | epoch còn ~18 phút
+12:57:13 | INFO | ep 3/3 it 51/1139 loss 0.0869 beta 0.0 | 8 ảnh/s | epoch còn ~18 phút
+12:57:38 | INFO | ep 3/3 it 76/1139 loss 0.0035 beta 0.0 | 8 ảnh/s | epoch còn ~17 phút
+12:58:02 | INFO | ep 3/3 it 101/1139 loss 0.0925 beta 0.0 | 8 ảnh/s | epoch còn ~17 phút
+12:58:27 | INFO | ep 3/3 it 126/1139 loss 0.2565 beta 0.0 | 8 ảnh/s | epoch còn ~17 phút
+12:58:51 | INFO | ep 3/3 it 151/1139 loss 0.0933 beta 0.0 | 8 ảnh/s | epoch còn ~16 phút
+12:59:16 | INFO | ep 3/3 it 176/1139 loss 0.1174 beta 0.0 | 8 ảnh/s | epoch còn ~16 phút
+12:59:40 | INFO | ep 3/3 it 201/1139 loss 0.0045 beta 0.0 | 8 ảnh/s | epoch còn ~15 phút
+13:00:05 | INFO | ep 3/3 it 226/1139 loss 0.0363 beta 0.0 | 8 ảnh/s | epoch còn ~15 phút
+13:00:29 | INFO | ep 3/3 it 251/1139 loss 0.0353 beta 0.0 | 8 ảnh/s | epoch còn ~14 phút
+13:00:54 | INFO | ep 3/3 it 276/1139 loss 0.0496 beta 0.0 | 8 ảnh/s | epoch còn ~14 phút
+13:01:18 | INFO | ep 3/3 it 301/1139 loss 0.0806 beta 0.0 | 8 ảnh/s | epoch còn ~14 phút
+13:01:43 | INFO | ep 3/3 it 326/1139 loss 0.0380 beta 0.0 | 8 ảnh/s | epoch còn ~13 phút
+13:02:08 | INFO | ep 3/3 it 351/1139 loss 0.2078 beta 0.0 | 8 ảnh/s | epoch còn ~13 phút
+13:02:32 | INFO | ep 3/3 it 376/1139 loss 0.0290 beta 0.0 | 8 ảnh/s | epoch còn ~12 phút
+13:02:57 | INFO | ep 3/3 it 401/1139 loss 0.0032 beta 0.0 | 8 ảnh/s | epoch còn ~12 phút
+13:03:21 | INFO | ep 3/3 it 426/1139 loss 0.0314 beta 0.0 | 8 ảnh/s | epoch còn ~12 phút
+13:03:46 | INFO | ep 3/3 it 451/1139 loss 0.0761 beta 0.0 | 8 ảnh/s | epoch còn ~11 phút
+13:04:10 | INFO | ep 3/3 it 476/1139 loss 0.0368 beta 0.0 | 8 ảnh/s | epoch còn ~11 phút
+13:04:35 | INFO | ep 3/3 it 501/1139 loss 0.2114 beta 0.0 | 8 ảnh/s | epoch còn ~10 phút
+13:04:59 | INFO | ep 3/3 it 526/1139 loss 0.0392 beta 0.0 | 8 ảnh/s | epoch còn ~10 phút
+13:05:24 | INFO | ep 3/3 it 551/1139 loss 0.0306 beta 0.0 | 8 ảnh/s | epoch còn ~10 phút
+13:05:48 | INFO | ep 3/3 it 576/1139 loss 0.0143 beta 0.0 | 8 ảnh/s | epoch còn ~9 phút
+13:06:13 | INFO | ep 3/3 it 601/1139 loss 0.0092 beta 0.0 | 8 ảnh/s | epoch còn ~9 phút
+13:06:37 | INFO | ep 3/3 it 626/1139 loss 0.4042 beta 0.0 | 8 ảnh/s | epoch còn ~8 phút
+13:07:02 | INFO | ep 3/3 it 651/1139 loss 0.0592 beta 0.0 | 8 ảnh/s | epoch còn ~8 phút
+13:07:26 | INFO | ep 3/3 it 676/1139 loss 0.0201 beta 0.0 | 8 ảnh/s | epoch còn ~8 phút
+13:07:51 | INFO | ep 3/3 it 701/1139 loss 0.1670 beta 0.0 | 8 ảnh/s | epoch còn ~7 phút
+13:08:16 | INFO | ep 3/3 it 726/1139 loss 0.0671 beta 0.0 | 8 ảnh/s | epoch còn ~7 phút
+13:08:41 | INFO | ep 3/3 it 751/1139 loss 0.0107 beta 0.0 | 8 ảnh/s | epoch còn ~6 phút
+13:09:05 | INFO | ep 3/3 it 776/1139 loss 0.0231 beta 0.0 | 8 ảnh/s | epoch còn ~6 phút
+13:09:29 | INFO | ep 3/3 it 801/1139 loss 0.0106 beta 0.0 | 8 ảnh/s | epoch còn ~6 phút
+13:09:54 | INFO | ep 3/3 it 826/1139 loss 0.0257 beta 0.0 | 8 ảnh/s | epoch còn ~5 phút
+13:10:18 | INFO | ep 3/3 it 851/1139 loss 0.0019 beta 0.0 | 8 ảnh/s | epoch còn ~5 phút
+13:10:43 | INFO | ep 3/3 it 876/1139 loss 0.7049 beta 0.0 | 8 ảnh/s | epoch còn ~4 phút
+13:11:08 | INFO | ep 3/3 it 901/1139 loss 0.0018 beta 0.0 | 8 ảnh/s | epoch còn ~4 phút
+13:11:33 | INFO | ep 3/3 it 926/1139 loss 0.2670 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+13:11:58 | INFO | ep 3/3 it 951/1139 loss 0.0154 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+13:12:23 | INFO | ep 3/3 it 976/1139 loss 0.0027 beta 0.0 | 8 ảnh/s | epoch còn ~3 phút
+13:12:48 | INFO | ep 3/3 it 1001/1139 loss 0.0112 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+13:13:13 | INFO | ep 3/3 it 1026/1139 loss 0.0465 beta 0.0 | 8 ảnh/s | epoch còn ~2 phút
+13:13:37 | INFO | ep 3/3 it 1051/1139 loss 0.0019 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+13:14:02 | INFO | ep 3/3 it 1076/1139 loss 0.0523 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+13:14:27 | INFO | ep 3/3 it 1101/1139 loss 0.2762 beta 0.0 | 8 ảnh/s | epoch còn ~1 phút
+13:14:51 | INFO | ep 3/3 it 1126/1139 loss 0.9163 beta 0.0 | 8 ảnh/s | epoch còn ~0 phút
+13:15:04 | INFO | ep 3/3 it 1139/1139 loss 0.0305 beta 0.0 | 8 ảnh/s | epoch còn ~0 phút
+13:15:04 | INFO | Epoch 2: loss 0.0909 | loss theo môi trường {'gen:genimage_sd14_train': 0.09089319350848876} | 1121s
+13:19:53 | INFO | VAL epoch 2 (EMA): {'indomain': 0.9980033627574612, 'holdout': 0.5325000000000001}
+13:19:53 | INFO | VAL epoch 2: {'indomain': 0.9981960207370043, 'holdout': 0.5338111111111111} | tiêu chí holdout=0.5338 (raw)
+13:19:54 | INFO | Dùng checkpoint tốt nhất theo VAL: epoch 1 (điểm 0.5357)
+13:21:24 | INFO | Ngưỡng chọn trên VAL: 0.887
+13:21:25 | INFO | Xong VIT1_rgb_deb_full_s0
+19:34:06 | INFO | VIT1_rgb_deb_full_s0: đã có result.json -> bỏ qua (dùng --force để chạy lại)
+20:01:11 | INFO | VIT1_rgb_deb_full_s0: đã có result.json -> bỏ qua (dùng --force để chạy lại)
+20:01:49 | INFO | VIT1_rgb_deb_full_s0: đã có result.json -> bỏ qua (dùng --force để chạy lại)

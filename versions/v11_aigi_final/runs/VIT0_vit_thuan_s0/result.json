@@ -1,0 +1,48 @@
+{
+  "exp": "VIT0_vit_thuan_s0",
+  "commit": "unknown",
+  "envs": [
+    "gen:genimage_sd14_train"
+  ],
+  "n_train": 9108,
+  "params": 21666049,
+  "groups": [],
+  "gates": {},
+  "gate_hist": [
+    {},
+    {},
+    {}
+  ],
+  "test": {},
+  "penalty": "erm",
+  "precision": "fp32",
+  "train_time_s": 1346.4,
+  "peak_mem_gb": 2.44,
+  "keep_random": false,
+  "val_score": 0.5692222222222222,
+  "best_epoch": 2,
+  "val_hist": [
+    {
+      "epoch": 0,
+      "weights": "raw",
+      "indomain": 0.9967773574330951,
+      "holdout": 0.5298222222222222
+    },
+    {
+      "epoch": 1,
+      "weights": "raw",
+      "indomain": 0.9991943393582738,
+      "holdout": 0.5656
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "indomain": 0.9992118537200505,
+      "holdout": 0.5692222222222222
+    }
+  ],
+  "val_holdout_env": "vae_flux",
+  "val_threshold": 0.7381575107574463,
+  "ema": 0.999,
+  "head_lr_mult": 5.0
+}
